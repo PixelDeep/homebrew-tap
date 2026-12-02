@@ -4,8 +4,12 @@ Command-line tools from Cats on Keyboards. For now: `catalog`, the terminal app 
 [Catalog](https://catalog.catsonkeyboards.se), a project tool.
 
 ```
+brew tap pixeldeep/tap
+brew trust pixeldeep/tap
 brew install pixeldeep/tap/catalog
 ```
+
+(Homebrew 7 loads formulas from a tap like this one only once you've trusted it.)
 
 Upgrading:
 
