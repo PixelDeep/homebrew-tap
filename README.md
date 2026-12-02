@@ -14,8 +14,10 @@ brew install pixeldeep/tap/catalog
 Upgrading:
 
 ```
-brew upgrade catalog
+brew update && brew upgrade catalog
 ```
+
+(`brew update` first: Homebrew refreshes a tap like this one by itself only once a day.)
 
 The formula is written by Catalog's release workflow; the program is downloaded from
 catalog.catsonkeyboards.se. It needs an account on that server: `catalog login` signs in.
