@@ -1,9 +1,10 @@
-# Homebrew tap for Catalog
+# Homebrew tap for Cats on Keyboards
 
-The terminal app for [Catalog](https://catalog.catsonkeyboards.se), a project tool.
+Command-line tools from Cats on Keyboards. For now: `catalog`, the terminal app for
+[Catalog](https://catalog.catsonkeyboards.se), a project tool.
 
 ```
-brew install pixeldeep/catalog/catalog
+brew install pixeldeep/tap/catalog
 ```
 
 Upgrading:
