@@ -2,27 +2,27 @@
 class Catalog < Formula
   desc "Terminal app for Catalog, the project tool"
   homepage "https://catalog.catsonkeyboards.se"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      url "https://catalog.catsonkeyboards.se/downloads/tui/0.3.0/catalog_0.3.0_darwin_arm64.tar.gz"
-      sha256 "9d495a50ffe216abdd22c84b4186792b59ae5e2bbbf0187c83be919140e66ca4"
+      url "https://catalog.catsonkeyboards.se/downloads/tui/0.4.0/catalog_0.4.0_darwin_arm64.tar.gz"
+      sha256 "5ca8a46a5e50dcf004878f005aaa0400be1599da9ed38c3d53d2f4b55338103f"
     end
     on_intel do
-      url "https://catalog.catsonkeyboards.se/downloads/tui/0.3.0/catalog_0.3.0_darwin_amd64.tar.gz"
-      sha256 "489f2043c77e5d080c91972947773e684cd409756d509759a29208ac259a75e3"
+      url "https://catalog.catsonkeyboards.se/downloads/tui/0.4.0/catalog_0.4.0_darwin_amd64.tar.gz"
+      sha256 "2cd80315cacf56032571694fd6c4b7a55081e90b764f1d7d0fc942599a1aeb48"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://catalog.catsonkeyboards.se/downloads/tui/0.3.0/catalog_0.3.0_linux_arm64.tar.gz"
-      sha256 "cd347a7d4a2df472b213d8e37ebd54827fc7df9e07e1bded28b020ad73ad7d2d"
+      url "https://catalog.catsonkeyboards.se/downloads/tui/0.4.0/catalog_0.4.0_linux_arm64.tar.gz"
+      sha256 "7b2bab64e31ee30e727a768215c61d69f1960b62f2a6b8a02f8c3cd994e03edc"
     end
     on_intel do
-      url "https://catalog.catsonkeyboards.se/downloads/tui/0.3.0/catalog_0.3.0_linux_amd64.tar.gz"
-      sha256 "68de7635d78b48ca5a69b0d0a79fd5ca1a4bb3a5ca619b6bd21088a1cccb057b"
+      url "https://catalog.catsonkeyboards.se/downloads/tui/0.4.0/catalog_0.4.0_linux_amd64.tar.gz"
+      sha256 "8eb1e4c1a7cab043e7d3bb9f6f1729283f13d31c1db467e68999d93eb550f743"
     end
   end
 
